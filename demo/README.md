@@ -10,4 +10,6 @@
 
 [ペーパーカンパニー・経団連・銀行・外為の検証](corporate-bank-fx-audit.md) · [出典付き数値CSV](audit-evidence.csv)
 
+[府省庁の人員・予算・成果、OECDの議席とG7議員報酬](institutions/README.md)
+
 [試験報告書](../TLIM_Public_Expenditure_Audit_2026.pdf) · Hiroki Tamba · [ORCID 0009-0004-7635-0741](https://orcid.org/0009-0004-7635-0741)
