@@ -8,4 +8,6 @@
 - CRSの受領残高と、海外投資等を行う個人への調査で把握された申告漏れを表示します。
 - 給付への換算には、総務省統計局の2026年6月1日現在の日本人人口を使用します。
 
+[ペーパーカンパニー・経団連・銀行・外為の検証](corporate-bank-fx-audit.md) · [出典付き数値CSV](audit-evidence.csv)
+
 [試験報告書](../TLIM_Public_Expenditure_Audit_2026.pdf) · Hiroki Tamba · [ORCID 0009-0004-7635-0741](https://orcid.org/0009-0004-7635-0741)
